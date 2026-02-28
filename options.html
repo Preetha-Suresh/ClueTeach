@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Clue Teacher Settings</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 30px;
+      max-width: 700px;
+      margin: 0 auto;
+      background-color: #f4f6f8;
+    }
+
+    h1 {
+      color: #2e7d32;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    .toggle-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    button {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+    
+    .success-message {
+      color: green;
+      margin-top: 10px;
+      display: none;
+    }
+
+    .info-text {
+      font-size: 13px;
+      color: #555;
+      margin-top: 5px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Clue Teacher Settings</h1>
+
+  <!-- API Key Section -->
+  <div class="card">
+    <div class="form-group">
+      <label for="api-key">Gemini API Key</label>
+      <input type="text" id="api-key" placeholder="Enter your Gemini API key" />
+      <p class="info-text">
+        Get your API key from 
+        <a href="https://makersuite.google.com/app/apikey" target="_blank">
+          Google AI Studio
+        </a>
+      </p>
+    </div>
+
+    <button id="save-btn">Save API Key</button>
+    <p id="success-message" class="success-message">
+      Settings saved successfully!
+    </p>
+  </div>
+
+  <script src="options.js"></script>
+
+</body>
+</html>
